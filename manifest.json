@@ -1,0 +1,8 @@
+{
+    "updated_at":  "2026-12-19T03:28:30.2841503Z",
+    "host":  "DESKTOP-908DE9L",
+    "cipher":  "aes-256-cbc-pbkdf2-100000",
+    "plaintext_sha256":  "02b939cbe8c59d8d686598dad00fca23b5d741d5ecc2b531b16f033cdf81bcac",
+    "ciphertext_sha256":  "39b8e87b14162a7df7210d2b3307120d0ce66ab0fc6c73c79a72ec0cb2cd6e2d",
+    "file_count":  24
+}
