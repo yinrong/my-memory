@@ -1,8 +1,8 @@
 {
-    "updated_at":  "2026-12-25T18:44:05.1954825Z",
-    "host":  null,
+    "updated_at":  "2026-12-26T02:53:44.9195889Z",
+    "host":  "DESKTOP-908DE9L",
     "cipher":  "aes-256-cbc-pbkdf2-100000",
-    "plaintext_sha256":  "ba10131ef4318519db774107904ad8143c14eac1f910f144992d6f58083948c2",
-    "ciphertext_sha256":  "d2c6a942ff78ccc5b6000c39c2cdc42752f47c89c1a5445f6cc2228e07f1303c",
+    "plaintext_sha256":  "81e3c8ba6149bba6b29116e16e6b01d73048460af684c99fd12b3cb30d1fccc1",
+    "ciphertext_sha256":  "0b39cbca604e101ee94924339cbb5d8f12d27850c75cfd33feaea8eba474bc5f",
     "file_count":  26
 }
